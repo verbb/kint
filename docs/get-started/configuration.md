@@ -21,7 +21,7 @@ All other settings keep their defaults. Add any further settings you want to cha
 
 **Type:** `array` · **Default:** `[]`
 
-The [Kint Settings](https://kint-php.github.io/kint/settings/) to apply globally.
+The [Kint Settings](https://kint-php.github.io/kint/settings/) to apply globally. For example, `['enabled_mode' => false]` turns off the `microtime()` and `trace()` Twig functions and Kint's PHP `d()` and `s()` helpers. The Twig `d()`, `s()` and `j()` functions follow Craft's `devMode` instead.
 :::
 
 

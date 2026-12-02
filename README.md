@@ -11,7 +11,7 @@ Craft objects get complicated quickly, and a wall of raw output rarely makes the
 - Use Kint from modules, plugins, and project code.
 - Explore properties, types and nested values in collapsible, navigable output.
 - Tune how much of large values should be expanded.
-- Keep debugging available for development and disabled where it should not render.
+- Output the Twig `d()`, `s()` and `j()` dumps only while Craft's `devMode` is enabled.
 
 ## Documentation
 

@@ -1,8 +1,9 @@
 # Overview
 Kint is an interactive debugger for PHP applications. Full documentation is available at https://github.com/kint-php/kint/.
 
-Its advantages include that it can be run out of devMode (though you would not want to use it in a public setting), and
-it is interactive, with keyboard shortcuts to expand and collapse objects, separates content from methods, etc.
+Kint's output is interactive, with keyboard shortcuts to expand and collapse objects, and it separates an object's content from its methods.
+
+The Twig `d()`, `s()` and `j()` functions only output anything while Craft's `devMode` is enabled. The `microtime()` and `trace()` Twig functions, and Kint's own `d()` and `s()` helpers in PHP, aren't tied to `devMode`. To turn those off on an environment, set Kint's `enabled_mode` to `false` with the `kintSettings` setting described on [Configuration](docs:get-started/configuration).
 
 ![An expanded value in the Kint debugger](../../screenshots/kint-debugger.png)
 
