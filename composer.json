@@ -45,5 +45,8 @@
         "handle": "kint",
         "changelogUrl": "https://raw.githubusercontent.com/verbb/kint/craft-5/CHANGELOG.md",
         "class": "verbb\\kint\\Kint"
+    },
+    "config": {
+        "sort-packages": true
     }
 }
