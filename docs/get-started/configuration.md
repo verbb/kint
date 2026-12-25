@@ -16,6 +16,16 @@ All other settings keep their defaults. Add any further settings you want to cha
 
 ## Configuration Options
 
+The control panel only covers the display theme. The other settings can only be set in the configuration file.
+
+::: reference
+### `kintDisplayTheme`
+
+**Type:** `string` · **Default:** `'original.css'`
+
+The theme that `d()` uses for its output. Choose from `original.css`, `solarized.css`, `solarized-dark.css` or `aante-light.css`. A `theme` value in [`richRendererSettings`](#richrenderersettings) is used instead of this one.
+:::
+
 ::: reference
 ### `kintSettings`
 
