@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.0.10 - 2026-12-28
+
+### Added
+- Add the display theme setting to the docs, and explain which settings are in the control panel.
+
 ## 4.0.9 - 2026-11-29
 
 ### Added
